@@ -177,7 +177,7 @@
     // stat pills
     html += '<div class="stat-pills">' +
       '<div class="stat-pill"><div class="n mono-num">' + stats.pending + '</div><div class="l">Pending</div></div>' +
-      '<div class="stat-pill green"><div class="n mono-num">' + stats.doneToday + '</div><div class="l">Done today</div></div>' +
+      '<div class="stat-pill green"><div class="n mono-num">' + stats.doneToday + '</div><div class="l">Done</div></div>' +
       '<div class="stat-pill pink"><div class="n mono-num">' + stats.overdue + '</div><div class="l">Overdue</div></div>' +
       '</div>';
 
@@ -418,7 +418,7 @@
 
     // stats row
     html += '<div class="stat-pills">' +
-      '<div class="stat-pill green"><div class="n mono-num">' + stats.doneToday + '</div><div class="l">Done today</div></div>' +
+      '<div class="stat-pill green"><div class="n mono-num">' + stats.doneToday + '</div><div class="l">Done</div></div>' +
       '<div class="stat-pill pink"><div class="n mono-num">' + (meta.rescueWins || 0) + '</div><div class="l">Rescues</div></div>' +
       '<div class="stat-pill gold"><div class="n mono-num">' + sessions.length + '</div><div class="l">Sessions</div></div>' +
       '</div>';
