@@ -58,7 +58,7 @@ input, textarea { -webkit-appearance: none; }
     linear-gradient(160deg, #F4F2F7, #EDEBF2);
 }
 .backdrop-note {
-  position: fixed; z-index: 1; left: 50%; bottom: 22px; transform: translateX(-50%);
+  position: fixed; z-index: 1; left: 28px; bottom: 22px;
   font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);
   display: none;
 }
@@ -384,3 +384,5 @@ textarea.field { min-height: 88px; resize: none; font-weight: 600; font-size: 15
 /* QA fixes */
 .row > .btn { min-width: 0; }
 .row > .btn.grow { flex: 1 1 0; }
+.exam-banner .icon-btn { color: var(--ink); flex: 0 0 auto; }
+.field::placeholder, textarea::placeholder { color: #B4AFBE; font-weight: 600; }

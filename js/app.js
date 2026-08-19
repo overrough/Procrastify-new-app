@@ -47,6 +47,7 @@
 
   function goApp(tab) {
     showScreen('app');
+    if (!state.lastLevel) state.lastLevel = St.levelFor(St.S.meta.xp || 0).level;
     St.evaluateBadges();
     setTab(tab || state.tab);
   }
@@ -724,8 +725,12 @@
       }, 700);
     }
     const lvl = St.levelFor(St.S.meta.xp || 0);
-    if (lvl.level > (state.lastLevel || before.level || 1) && state.lastLevel) {
-      toast('LEVEL UP · ' + esc(lvl.title) + ' ⚡', 'xp');
+    const prevLevel = state.lastLevel || before.level || 1;
+    if (lvl.level > prevLevel) {
+      setTimeout(() => {
+        toast('LEVEL UP · ' + esc(lvl.title) + ' ⚡', 'xp');
+        confetti({ count: 70 });
+      }, 1100);
     }
     state.lastLevel = lvl.level;
   }

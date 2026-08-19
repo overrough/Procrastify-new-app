@@ -159,6 +159,7 @@
     ctx.fillStyle = '#FF3366'; ctx.font = '800 28px Outfit, sans-serif';
     ctx.fillText('procrastify · stop scrolling, start studying', 80, H - 70);
 
+    toast('Building your card 🎨');
     canvas.toBlob(blob2 => {
       if (!blob2) { toast('Could not build the image 😕'); return; }
       const file = new File([blob2], filename || 'procrastify.png', { type: 'image/png' });
